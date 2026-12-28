@@ -18,6 +18,8 @@ summary{cursor:pointer;font-weight:700}
 details p{margin-top:.5rem}
 .home main{text-align:center}
 .line{margin:auto;font-size:1.3rem;font-weight:600;text-wrap:balance}
+.get{display:inline-block;margin-top:1.5rem;padding:1rem 2rem;border-radius:99rem;font-size:1.3rem;font-weight:900;color:#fff;background:#b3152f;border-bottom:.3rem solid #7c0d20;text-decoration:none}
+.soon{margin:.75rem auto 0;color:#7a5a4a}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:1.75rem}
 nav a{padding:.75rem 1.75rem;border-radius:99rem;font-weight:800;color:#fff;background:#2f8f1f;border-bottom:.25rem solid #1d6411;text-decoration:none}
 footer{display:flex;gap:1.75rem;margin-top:auto;font-weight:700}
